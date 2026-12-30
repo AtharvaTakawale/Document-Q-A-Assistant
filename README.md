@@ -1,4 +1,4 @@
-# StudyMate
+# Document Q&A Assistant
 
 An AI-powered PDF Q&A assistant. Upload a PDF, ask questions, and get answers grounded strictly in the document's content using Retrieval-Augmented Generation (RAG).
 
